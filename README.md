@@ -117,13 +117,13 @@ Indian-Ecommerce-EDA/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Indian-Ecommerce-EDA.git
+git clone https://github.com/Aryan2531/EDA-capstone
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd Indian-Ecommerce-EDA
+cd Ecommerce_EDA_Capstone
 ```
 
 ### 3. Install the required libraries
