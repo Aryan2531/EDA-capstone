@@ -1,6 +1,0 @@
-Condition,Count
-"Product price >= Rs. 50,000",108
-Delivery days > 30,499597
-Session duration > 300 minutes,0
-GST amount == 0,0
-Shipping cost < 0,0

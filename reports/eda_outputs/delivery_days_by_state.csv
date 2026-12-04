@@ -1,4 +1,4 @@
-buyer_state,count,mean,median,std
+buyer_state,delivered_records,average_delivery_days,median_delivery_days,std_delivery_days
 TN,108176,70.21449304836563,14.0,84.58266066961656
 GJ,86786,70.17696402645588,14.0,84.39019723299828
 DL,129910,70.13759525825571,14.0,84.3100961645324
