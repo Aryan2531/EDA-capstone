@@ -183,7 +183,7 @@ The project aims to provide data-driven insights into:
 
 Aryan Yadav
 
-CDAC – Post Graduate Diploma in Big Data Analytics (PG-DBDA)
+CDAC – PGCP-DBDA
 
 **Project:** Indian E-Commerce Transaction Analysis
 
